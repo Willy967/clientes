@@ -1,0 +1,7 @@
+Variable;Tipo;Descripción;Ejemplo
+CustomerID;Categórica;Identificador único del cliente;7590-VHVEG
+Gender;Categórica;Género;Female
+MonthlyCharges;Numérica;Cantidad cobrada mensualmente;29.85
+TotalCharges;Numérica;Cargos totales acumulados;29.85
+Contract;Categórica;Tipo de contrato;Month-to-month
+Churn;Objetivo;Cliente que abandonó (Yes) o no (No);No
